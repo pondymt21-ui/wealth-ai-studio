@@ -1,1 +1,1 @@
-export const metadata={title:"WEALTH AI STUDIO"};export default function RootLayout({children}){return <html lang="th"><body style={{fontFamily:"system-ui,sans-serif",margin:0,background:"#070b18",color:"#fff"}}>{children}</body></html>}
+export const metadata={title:"WEALTH AI STUDIO",description:"เครื่องมือ AI ฟรีสำหรับคนขายของ เกมเด็ก ดูหนัง ฟังเพลง และข่าว"};export default function RootLayout({children}){return <html lang="th"><body style={{fontFamily:"system-ui,sans-serif",margin:0,background:"#070b18",color:"#fff"}}>{children}</body></html>}
