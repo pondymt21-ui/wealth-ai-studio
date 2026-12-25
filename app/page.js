@@ -1,3 +1,4 @@
+import TvPlayer from "./TvPlayer";
 
 export default function Home(){
 const nav=[["🎮 เกมเด็ก","/games"],["🎬 ดูหนัง","/movies"],["🎵 ฟังเพลง","/music"],["📰 ข่าว","/news"],["📚 บทความ","/blog"],["🛍️ สินค้าแนะนำ","/shop"],["🛎️ บริการ","/services"]];
@@ -60,14 +61,7 @@ footer a{color:#93a2bb;text-decoration:none}
 <div className="navtop"><a className="logo" href="/">◆ WEALTH <span>AI STUDIO</span></a>
 <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="login" href="/login">เข้าสู่ระบบ</a><a className="signup" href="/login">✨ สมัครสมาชิกฟรี</a></div></div>
 <div className="menu">{nav.map(n=><a key={n[1]} href={n[1]}>{n[0]}</a>)}</div>
-</nav><section style={{marginTop:22,background:"linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.012))",border:"1px solid rgba(245,197,66,.28)",borderRadius:28,padding:22,boxShadow:"0 30px 70px rgba(0,0,0,.45)"}}>
-<div style={{display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:12,marginBottom:16}}>
-<b style={{fontSize:22}}>📺 ทีวีสด <span className="gold">ช่อง 8</span> <span style={{background:"#dc2626",color:"#fff",fontSize:13,padding:"4px 12px",borderRadius:999,verticalAlign:3}}>● LIVE</span></b>
-<span style={{display:"flex",gap:10,flexWrap:"wrap"}}><a href="https://www.thaich8.com" target="_blank" rel="noreferrer" style={{color:"#fde68a",border:"1px solid rgba(245,197,66,.45)",padding:"9px 18px",borderRadius:999,textDecoration:"none",fontWeight:600}}>ดูสดเว็บทางการช่อง 8 →</a><a href="/news" style={{color:"#e2e8f0",border:"1px solid rgba(255,255,255,.16)",padding:"9px 18px",borderRadius:999,textDecoration:"none"}}>📰 ข่าวทั้งหมด</a></span></div>
-<div style={{position:"relative",paddingTop:"56.25%",borderRadius:20,overflow:"hidden",background:"#000",border:"1px solid rgba(255,255,255,.1)"}}>
-<iframe src="https://www.youtube.com/embed/live_stream?channel=UCtBu8Wb2BUoduUXJS9Uss7Q&autoplay=1&mute=1&playsinline=1&rel=0" title="ช่อง 8 ถ่ายทอดสด" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowFullScreen style={{position:"absolute",inset:0,width:"100%",height:"100%",border:0}}></iframe></div>
-<p style={{color:"#93a2bb",fontWeight:300,margin:"14px 4px 2px"}}>🔇 เบราว์เซอร์บังคับให้เริ่มแบบปิดเสียง กดไอคอนลำโพงในจอเพื่อเปิดเสียง · ไลฟ์จากช่อง YouTube ทางการของช่อง 8 ตามผังรายการสด หากช่วงนั้นไม่มีไลฟ์ จอจะแสดงสถานะรอรายการถัดไป กดปุ่มเว็บทางการด้านบนเพื่อดูสดตลอดผังได้เลยครับ</p>
-</section>
+</nav><TvPlayer/>
 
 <section className="hero">
 <span className="badge">✦ เครื่องมือ AI สำหรับคนขายของและอยากมีรายได้เสริม</span>
