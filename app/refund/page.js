@@ -1,0 +1,1 @@
+export default function Page(){return <main style={{maxWidth:820,margin:"auto",padding:40,lineHeight:1.9}}><a href="/" style={{color:"#f5c542"}}>← หน้าแรก</a><h1>นโยบายคืนเงิน</h1><p style={{color:"#cbd5e1"}}>หากชำระเงินแล้วไม่ได้รับเครดิตภายใน 24 ชั่วโมง กรุณาติดต่อแอดมินพร้อมสลิป เราจะเติมเครดิตหรือคืนเงินเต็มจำนวน เครดิตที่ใช้ไปแล้วไม่สามารถคืนเป็นเงินสดได้</p></main>}
