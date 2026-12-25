@@ -1,4 +1,114 @@
-export default function Home(){const tools=[["✍️ AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ เลือกแพลตฟอร์มและโทนเสียงได้","https://gemini.google.com/app?hl=th"],["💡 AI Business Idea","วิเคราะห์ไอเดียธุรกิจจากทุนและทักษะของคุณ พร้อมแผน 7 วัน","https://gemini.google.com/app?hl=th"],["🧮 Profit Calculator","คำนวณกำไรจริง รวมค่าส่งและค่าธรรมเนียม ก่อนตั้งราคา","/tools/calculator"],["👤 Dashboard สมาชิก","ดูเครื่องมือและเกมทั้งหมดของคุณ ใช้ฟรี","/dashboard"],["🎮 โซนเกมเด็ก 5 เกม","เกมงู จับคู่ภาพ ทายตัวเลข เป่ายิ้งฉุบ บวกเลข เล่นฟรี","/games"]];const faqs=[["ต้องโหลดแอปไหม?","ไม่ต้องครับ ใช้งานผ่านเว็บได้ทั้งมือถือและคอมพิวเตอร์"],["ใช้ฟรีจริงไหม?","ฟรีจริงครับ ทุกเครื่องมือและทุกเกม ไม่มีเครดิต ไม่มีค่าบริการ"],["ต้องสมัครสมาชิกไหม?","เครื่องมือ AI และเกมใช้ได้เลย สมัครสมาชิกไว้เพื่อเก็บข้อมูลของคุณเท่านั้น"],["AI มาจากไหน?","เราใช้ Google Gemini API ผ่านระบบของ WEALTH AI STUDIO ไม่ต้องสมัครแยก"]];return <main style={{maxWidth:1100,margin:"auto",padding:"36px 20px"}}><nav style={{position:"sticky",top:14,zIndex:30,display:"flex",justifyContent:"space-between",alignItems:"center",flexWrap:"wrap",gap:14,background:"rgba(15,23,42,.82)",backdropFilter:"blur(14px)",border:"1px solid #26304d",borderRadius:20,padding:"14px 18px",boxShadow:"0 12px 36px rgba(0,0,0,.35)"}}><a href="/" style={{color:"#f5c542",fontSize:20,fontWeight:900,textDecoration:"none",letterSpacing:.4}}>◆ WEALTH <span style={{color:"#fff"}}>AI STUDIO</span></a><div style={{display:"flex",gap:9,flexWrap:"wrap",alignItems:"center"}}><a href="/games" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🎮 เกมเด็ก</a><a href="/movies" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🎬 ดูหนัง</a><a href="/music" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🎵 ฟังเพลง</a><a href="/news" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>📰 ข่าว</a><a href="/blog" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>📚 บทความ</a><a href="/shop" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🛍️ สินค้าแนะนำ</a><a href="/services" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🛎️ บริการ</a><a href="/pricing" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>🎉 ใช้ฟรี</a><a href="/login" style={{color:"#e2e8f0",textDecoration:"none",padding:"9px 15px",borderRadius:999,background:"rgba(255,255,255,.06)",border:"1px solid rgba(255,255,255,.09)",fontSize:15,whiteSpace:"nowrap"}}>👤 เข้าสู่ระบบ</a><a href="/login" style={{background:"linear-gradient(135deg,#fde68a,#f5c542 55%,#d97706)",color:"#111",padding:"11px 22px",borderRadius:999,fontWeight:900,textDecoration:"none",boxShadow:"0 6px 20px rgba(245,197,66,.35)",whiteSpace:"nowrap"}}>✨ สมัครสมาชิก</a></div></nav><section style={{textAlign:"center",padding:"76px 0 54px"}}><p style={{color:"#f5c542"}}>เครื่องมือ AI สำหรับคนขายของและอยากมีรายได้เสริม</p><h1 style={{fontSize:54,lineHeight:1.15,margin:"14px 0"}}>เขียนขาย คิดธุรกิจ คำนวณกำไร<br/><span style={{color:"#f5c542"}}>จบในเว็บเดียว</span></h1><p style={{color:"#cbd5e1",fontSize:18}}>ใช้ฟรีทุกคน ไม่มีเครดิต ไม่ต้องใส่บัตร ไม่ต้องโหลดแอป</p><a href="https://gemini.google.com/app?hl=th" style={{background:"#f5c542",color:"#111",padding:"15px 30px",borderRadius:12,display:"inline-block",fontWeight:800,textDecoration:"none",marginTop:14}}>เปิด Gemini ฟรี →</a><p style={{color:"#94a3b8",fontSize:14}}>🔒 ล็อกอินปลอดภัย · 🤖 Google Gemini AI · 🎉 ใช้ฟรีทุกเครื่องมือ</p></section><section style={{background:"#111827",border:"1px solid #26304d",borderRadius:18,padding:26,marginBottom:22}}><h2 style={{marginTop:0,textAlign:"center"}}>🔍 ค้นหา Google</h2><form action="https://www.google.com/search" method="get" target="_blank" style={{display:"flex",gap:10,maxWidth:680,margin:"auto"}}><input name="q" placeholder="พิมพ์สิ่งที่อยากค้นหา..." style={{flex:1,padding:"15px 18px",borderRadius:999,border:"1px solid #334155",background:"#0f172a",color:"#fff",fontSize:16}}/><button type="submit" style={{background:"#f5c542",border:0,padding:"0 28px",borderRadius:999,fontWeight:800,cursor:"pointer"}}>ค้นหา</button></form><div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(130px,1fr))",gap:12,marginTop:22}}>{[["📘","Facebook","https://www.facebook.com"],["🛍️","Shopee","https://shopee.co.th"],["📦","Amazon","https://www.amazon.com"],["📸","Instagram","https://www.instagram.com"],["▶️","YouTube","https://www.youtube.com"]].map(l=><a key={l[1]} href={l[2]} target="_blank" rel="noreferrer" style={{background:"#0f172a",border:"1px solid #26304d",borderRadius:14,padding:"18px 10px",textAlign:"center",color:"#fff",textDecoration:"none"}}><div style={{fontSize:34}}>{l[0]}</div><b>{l[1]}</b></a>)}</div></section><section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(230px,1fr))",gap:16}}>{tools.map(t=><a key={t[0]} href={t[2]} style={{background:"#111827",border:"1px solid #26304d",borderRadius:16,padding:24,color:"#fff",textDecoration:"none"}}><h3>{t[0]}</h3><p style={{color:"#94a3b8",lineHeight:1.7}}>{t[1]}</p><b style={{color:"#f5c542"}}>เปิดใช้งาน →</b></a>)}</section><section style={{padding:"64px 0"}}><h2 style={{textAlign:"center"}}>ใช้งานง่าย 3 ขั้นตอน</h2><div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(230px,1fr))",gap:16}}>{[["1. สมัครสมาชิก","ใช้อีเมลสมัคร รับ 10 เครดิตทันที"],["2. เลือกเครื่องมือ","พิมพ์สิ่งที่ต้องการ AI ทำงานให้ในไม่กี่วินาที"],["3. นำไปขายจริง","คัดลอกแคปชั่นหรือแผนธุรกิจไปใช้ได้เลย"]].map(s=><div key={s[0]} style={{background:"#0f172a",padding:24,borderRadius:16}}><h3 style={{color:"#f5c542"}}>{s[0]}</h3><p style={{color:"#cbd5e1"}}>{s[1]}</p></div>)}</div></section><section style={{background:"#111827",borderRadius:18,padding:32,textAlign:"center"}}><h2>🎉 ตอนนี้ใช้ฟรีทุกคน</h2><p style={{color:"#cbd5e1"}}>ทุกเครื่องมือ AI และทุกเกม เปิดให้ใช้ฟรี ไม่มีเครดิต ไม่มีค่าบริการ</p><a href="/games" style={{color:"#f5c542",fontWeight:700}}>ไปโซนเกมเด็ก →</a></section><section style={{padding:"56px 0"}}><h2>คำถามที่พบบ่อย</h2>{faqs.map(f=><div key={f[0]} style={{borderBottom:"1px solid #26304d",padding:"16px 0"}}><b>{f[0]}</b><p style={{color:"#94a3b8"}}>{f[1]}</p></div>)}</section><section style={{background:"linear-gradient(90deg,#f5c542,#d97706)",color:"#111",borderRadius:16,padding:22,textAlign:"center",margin:"10px 0 28px"}}><b style={{fontSize:20}}>📢 สนใจลงโฆษณาบนเว็บนี้?</b><p style={{margin:"8px 0 14px"}}>พื้นที่ด้านข้างและแบนเนอร์หน้าแรก ว่างให้จองแล้ววันนี้</p><a href="/advertise" style={{background:"#111",color:"#f5c542",padding:"11px 24px",borderRadius:999,fontWeight:800,textDecoration:"none"}}>ติดต่อลงโฆษณา →</a></section><section style={{background:"#111827",border:"1px solid #26304d",borderRadius:18,padding:28,textAlign:"center",margin:"10px 0 22px"}}><h2>🎁 รับแคปชั่นขายของฟรี 20 แบบ</h2><p style={{color:"#94a3b8"}}>กรอกอีเมล เราส่งให้ฟรี พร้อมเคล็ดลับขายของเป็นครั้งคราว ยกเลิกได้ทุกเมื่อ</p><form action="mailto:pondymt21@gmail.com" method="get" style={{display:"flex",gap:10,maxWidth:560,margin:"auto"}}><input type="hidden" name="subject" value="ขอรับแคปชั่นฟรี 20 แบบ"/><input name="body" type="email" required placeholder="อีเมลของคุณ" style={{flex:1,padding:14,borderRadius:12,border:"1px solid #334155",background:"#0f172a",color:"#fff"}}/><button style={{background:"#f5c542",border:0,padding:"0 24px",borderRadius:12,fontWeight:800,cursor:"pointer"}}>ส่งให้ฉัน</button></form></section><footer style={{borderTop:"1px solid #26304d",padding:"28px 0",color:"#94a3b8",display:"flex",justifyContent:"space-between",flexWrap:"wrap",gap:14}}><span>© 2026 WEALTH AI STUDIO</span><span><a href="/about" style={{color:"#94a3b8"}}>เกี่ยวกับเรา</a> · <a href="/privacy" style={{color:"#94a3b8"}}>ความเป็นส่วนตัว</a> · <a href="/terms" style={{color:"#94a3b8"}}>เงื่อนไขการใช้บริการ</a> · <a href="/refund" style={{color:"#94a3b8"}}>นโยบายคืนเงิน</a></span></footer><style>{`@media(max-width:1280px){.adside{display:none}}`}</style><aside className="adside" style={{position:"fixed",right:18,top:110,width:190,display:"flex",flexDirection:"column",gap:14,zIndex:20}}>
-<a href="/advertise" style={{background:"linear-gradient(160deg,#f5c542,#d97706)",color:"#111",borderRadius:16,padding:"24px 16px",textAlign:"center",textDecoration:"none"}}><div style={{fontSize:40}}>📢</div><b style={{fontSize:18}}>พื้นที่โฆษณา</b><p style={{margin:"8px 0"}}>ว่าง! ลงโฆษณาของคุณตรงนี้</p><span style={{background:"#111",color:"#f5c542",padding:"8px 14px",borderRadius:999,fontWeight:800,display:"inline-block"}}>ติดต่อลงโฆษณา</span></a>
-<a href="/advertise" style={{background:"#111827",border:"2px dashed #f5c542",color:"#fff",borderRadius:16,padding:"24px 16px",textAlign:"center",textDecoration:"none"}}><div style={{fontSize:34}}>🛍️</div><b>ร้านค้าของคุณ</b><p style={{color:"#94a3b8"}}>เห็นทุกครั้งที่คนเข้าเว็บ</p><span style={{color:"#f5c542",fontWeight:700}}>จองพื้นที่นี้ →</span></a>
-</aside></main>}
+
+export default function Home(){
+const nav=[["🎮 เกมเด็ก","/games"],["🎬 ดูหนัง","/movies"],["🎵 ฟังเพลง","/music"],["📰 ข่าว","/news"],["📚 บทความ","/blog"],["🛍️ สินค้าแนะนำ","/shop"],["🛎️ บริการ","/services"]];
+const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของให้น่าหยุดอ่าน พร้อมใช้ทุกแพลตฟอร์ม","https://gemini.google.com/app?hl=th"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนและทักษะ พร้อมแผนลงมือทำ 7 วัน","https://gemini.google.com/app?hl=th"],["🧮","Profit Calculator","คำนวณกำไรจริง รวมค่าส่งและค่าธรรมเนียม ก่อนตั้งราคา","/tools/calculator"],["👤","Dashboard สมาชิก","รวมเครื่องมือและเกมทั้งหมดไว้ในที่เดียว","/dashboard"]];
+const life=[["🎮","เกมเด็ก","5 เกมสนุก ปลอดภัย เล่นฟรี","/games"],["🎬","ดูหนัง","แอปหนังถูกลิขสิทธิ์ครบทุกค่าย","/movies"],["🎵","ฟังเพลง","เพลงไทยและสากลจากแอปดัง","/music"],["📰","ข่าววันนี้","สำนักข่าวเชื่อถือได้ อ่านฟรี","/news"]];
+const links=[["📘","Facebook","https://www.facebook.com"],["🛍️","Shopee","https://shopee.co.th"],["📦","Amazon","https://www.amazon.com"],["📸","Instagram","https://www.instagram.com"],["▶️","YouTube","https://www.youtube.com"]];
+const faqs=[["ต้องโหลดแอปไหม?","ไม่ต้องครับ ใช้งานผ่านเว็บได้ทั้งมือถือและคอมพิวเตอร์"],["ใช้ฟรีจริงไหม?","ฟรีจริงครับ ทุกเครื่องมือและทุกเกม ไม่มีเครดิต ไม่มีค่าบริการ"],["ต้องสมัครสมาชิกไหม?","เครื่องมือและเกมใช้ได้เลย สมัครไว้เพื่อความสะดวกในการกลับมาใช้งาน"],["AI มาจากไหน?","เราเชื่อมต่อไปยัง Google Gemini ให้ใช้งานได้ทันที ไม่ต้องค้นหาเอง"]];
+return <main className="wrap">
+<style>{`
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap');
+*{box-sizing:border-box} body{font-family:'Kanit',system-ui,sans-serif!important;background:#05070f!important}
+.wrap{max-width:1180px;margin:auto;padding:26px 22px 10px;position:relative}
+.wrap:before{content:"";position:fixed;inset:0;background:radial-gradient(700px 420px at 15% -5%,rgba(245,197,66,.16),transparent 60%),radial-gradient(800px 500px at 90% 0%,rgba(59,130,246,.14),transparent 60%),radial-gradient(600px 500px at 50% 110%,rgba(217,119,6,.10),transparent 60%);pointer-events:none;z-index:-1}
+.nav{position:sticky;top:16px;z-index:40;background:rgba(10,14,28,.72);backdrop-filter:blur(18px);border:1px solid rgba(245,197,66,.22);border-radius:22px;padding:16px 20px;box-shadow:0 24px 60px rgba(0,0,0,.5)}
+.navtop{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-size:22px;font-weight:800;letter-spacing:1.5px;color:#f5c542;text-decoration:none}
+.logo span{color:#fff;font-weight:300}
+.login{color:#e2e8f0;text-decoration:none;padding:10px 18px;border-radius:999px;border:1px solid rgba(255,255,255,.16)}
+.signup{background:linear-gradient(135deg,#fde68a,#f5c542 55%,#b45309);color:#111;padding:11px 24px;border-radius:999px;font-weight:800;text-decoration:none;box-shadow:0 10px 28px rgba(245,197,66,.35)}
+.menu{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.07)}
+.menu a{color:#cbd5e1;text-decoration:none;padding:8px 15px;border-radius:999px;font-size:15px;transition:.25s}
+.menu a:hover{color:#111;background:linear-gradient(135deg,#fde68a,#f5c542);transform:translateY(-2px)}
+.hero{text-align:center;padding:92px 10px 70px}
+.badge{display:inline-block;color:#fde68a;border:1px solid rgba(245,197,66,.4);background:rgba(245,197,66,.08);padding:8px 20px;border-radius:999px;font-size:14px;letter-spacing:1px}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:1.12;margin:26px 0 18px;font-weight:800}
+.gold{background:linear-gradient(100deg,#fef3c7,#f5c542 45%,#b45309 80%,#fde68a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#a8b3c7;font-size:19px;font-weight:300}
+.cta{display:inline-block;margin-top:30px;background:linear-gradient(135deg,#fde68a,#f5c542 55%,#b45309);color:#111;padding:17px 42px;border-radius:999px;font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 16px 40px rgba(245,197,66,.35);transition:.25s}
+.cta:hover{transform:translateY(-3px) scale(1.02)}
+.trust{margin-top:22px;color:#7c8aa5;font-size:14px;letter-spacing:.5px}
+.panel{background:linear-gradient(160deg,rgba(255,255,255,.055),rgba(255,255,255,.015));border:1px solid rgba(255,255,255,.09);border-radius:28px;padding:34px;box-shadow:0 30px 70px rgba(0,0,0,.4);margin-bottom:26px}
+h2.title{text-align:center;font-size:clamp(28px,4vw,40px);margin:70px 0 8px;font-weight:700}
+.sub{text-align:center;color:#8b98b0;font-weight:300;margin-bottom:34px}
+.search{display:flex;gap:10px;max-width:720px;margin:auto}
+.search input{flex:1;padding:17px 24px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.35);color:#fff;font-size:16px;font-family:inherit;outline:none}
+.search input:focus{border-color:#f5c542;box-shadow:0 0 0 4px rgba(245,197,66,.15)}
+.search button{background:linear-gradient(135deg,#fde68a,#f5c542);border:0;padding:0 34px;border-radius:999px;font-weight:800;cursor:pointer;font-family:inherit;font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.012));border:1px solid rgba(255,255,255,.09);border-radius:24px;padding:30px 26px;color:#fff;text-decoration:none;transition:.3s;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(245,197,66,.7),transparent)}
+.card:hover{transform:translateY(-6px);border-color:rgba(245,197,66,.45);box-shadow:0 26px 50px rgba(0,0,0,.5)}
+.icon{font-size:44px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:21px}
+.card p{color:#93a2bb;line-height:1.75;font-weight:300;margin:0 0 16px}
+.go{color:#f5c542;font-weight:700}
+.short{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:26px}
+.short a{background:rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.08);border-radius:20px;padding:22px 10px;text-align:center;color:#fff;text-decoration:none;transition:.25s}
+.short a:hover{transform:translateY(-4px);border-color:rgba(245,197,66,.5)}
+.faq{border-bottom:1px solid rgba(255,255,255,.08);padding:20px 4px}
+.faq p{color:#93a2bb;font-weight:300;margin:6px 0 0}
+.adbanner{background:linear-gradient(120deg,#fde68a,#f5c542 55%,#d97706);color:#111;border-radius:28px;padding:40px;text-align:center;margin:60px 0 26px;box-shadow:0 26px 60px rgba(217,119,6,.3)}
+footer{border-top:1px solid rgba(255,255,255,.08);padding:30px 0;color:#7c8aa5;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-weight:300}
+footer a{color:#93a2bb;text-decoration:none}
+.adside{position:fixed;right:16px;top:120px;width:185px;display:flex;flex-direction:column;gap:14px;z-index:20}
+@media(max-width:1420px){.adside{display:none}}
+@media(max-width:640px){.search{flex-direction:column}.search button{padding:15px}.panel{padding:24px 18px}.hero{padding:60px 4px 50px}}
+`}</style>
+
+<nav className="nav">
+<div className="navtop"><a className="logo" href="/">◆ WEALTH <span>AI STUDIO</span></a>
+<div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="login" href="/login">เข้าสู่ระบบ</a><a className="signup" href="/login">✨ สมัครสมาชิกฟรี</a></div></div>
+<div className="menu">{nav.map(n=><a key={n[1]} href={n[1]}>{n[0]}</a>)}</div>
+</nav>
+
+<section className="hero">
+<span className="badge">✦ เครื่องมือ AI สำหรับคนขายของและอยากมีรายได้เสริม</span>
+<h1>เขียนขาย คิดธุรกิจ คำนวณกำไร<br/><span className="gold">จบในเว็บเดียว</span></h1>
+<p>ใช้ฟรีทุกคน ไม่มีเครดิต ไม่ต้องใส่บัตร ไม่ต้องโหลดแอป</p>
+<a className="cta" href="https://gemini.google.com/app?hl=th">เปิด Gemini ฟรี →</a>
+<div className="trust">🔒 ล็อกอินปลอดภัย &nbsp;·&nbsp; 🤖 Google Gemini AI &nbsp;·&nbsp; 🎉 ใช้ฟรีทุกเครื่องมือ</div>
+</section>
+
+<section className="panel">
+<h2 style={{textAlign:"center",marginTop:0,fontSize:28}}>🔍 ค้นหา Google</h2>
+<form className="search" action="https://www.google.com/search" method="get" target="_blank">
+<input name="q" placeholder="พิมพ์สิ่งที่อยากค้นหา..."/><button type="submit">ค้นหา</button></form>
+<div className="short">{links.map(l=><a key={l[1]} href={l[2]} target="_blank" rel="noreferrer"><div style={{fontSize:36,marginBottom:8}}>{l[0]}</div><b>{l[1]}</b></a>)}</div>
+</section>
+
+<h2 className="title">เครื่องมือทำเงิน <span className="gold">ระดับโปร</span></h2>
+<p className="sub">เลือกเครื่องมือที่ต้องการ แล้วเริ่มได้ทันที ไม่ต้องติดตั้งอะไรเลย</p>
+<section className="grid">{tools.map(t=><a className="card" key={t[1]} href={t[3]}><div className="icon">{t[0]}</div><h3>{t[1]}</h3><p>{t[2]}</p><span className="go">เปิดใช้งาน →</span></a>)}</section>
+
+<h2 className="title">พักผ่อนและติดตามโลก <span className="gold">ในที่เดียว</span></h2>
+<p className="sub">เกมสำหรับเด็ก หนัง เพลง และข่าว จากแหล่งถูกลิขสิทธิ์ทั้งหมด</p>
+<section className="grid">{life.map(t=><a className="card" key={t[1]} href={t[3]} style={{textAlign:"center"}}><div className="icon">{t[0]}</div><h3>{t[1]}</h3><p>{t[2]}</p><span className="go">เข้าไปเลย →</span></a>)}</section>
+
+<h2 className="title">ใช้งานง่าย <span className="gold">3 ขั้นตอน</span></h2>
+<p className="sub">จากศูนย์ถึงขายจริง ในเวลาไม่กี่นาที</p>
+<section className="grid">{[["01","เลือกเครื่องมือ","แคปชั่น ไอเดียธุรกิจ หรือคำนวณกำไร กดเปิดได้เลย"],["02","ให้ AI ช่วยคิด","พิมพ์สิ่งที่ต้องการ Gemini ช่วยร่างให้ในไม่กี่วินาที"],["03","นำไปขายจริง","คัดลอกไปโพสต์ขาย ตั้งราคาแบบมีกำไรจริง"]].map(s=><div className="card" key={s[0]}><div style={{fontSize:38,fontWeight:800}} className="gold">{s[0]}</div><h3>{s[1]}</h3><p>{s[2]}</p></div>)}</section>
+
+<section className="adbanner"><b style={{fontSize:26}}>📢 สนใจลงโฆษณาบนเว็บนี้?</b>
+<p style={{margin:"10px 0 20px"}}>พื้นที่ด้านข้างและแบนเนอร์หน้าแรก ว่างให้จองแล้ววันนี้</p>
+<a href="/advertise" style={{background:"#111",color:"#f5c542",padding:"13px 30px",borderRadius:999,fontWeight:800,textDecoration:"none"}}>ติดต่อลงโฆษณา →</a></section>
+
+<section className="panel" style={{textAlign:"center"}}>
+<h2 style={{marginTop:0}}>🎁 รับแคปชั่นขายของฟรี 20 แบบ</h2>
+<p style={{color:"#93a2bb",fontWeight:300}}>กรอกอีเมล เราส่งให้ฟรี พร้อมเคล็ดลับขายของเป็นครั้งคราว ยกเลิกได้ทุกเมื่อ</p>
+<form className="search" action="mailto:pondymt21@gmail.com" method="get" style={{maxWidth:560}}>
+<input type="hidden" name="subject" value="ขอรับแคปชั่นฟรี 20 แบบ"/>
+<input name="body" type="email" required placeholder="อีเมลของคุณ"/><button type="submit">ส่งให้ฉัน</button></form>
+</section>
+
+<h2 className="title">คำถามที่พบบ่อย</h2><p className="sub">ทุกอย่างที่อยากรู้ก่อนเริ่มใช้</p>
+<section style={{maxWidth:820,margin:"0 auto 60px"}}>{faqs.map(f=><div className="faq" key={f[0]}><b>{f[0]}</b><p>{f[1]}</p></div>)}</section>
+
+<footer><span>© 2026 WEALTH AI STUDIO</span>
+<span><a href="/about">เกี่ยวกับเรา</a> · <a href="/privacy">ความเป็นส่วนตัว</a> · <a href="/terms">เงื่อนไขการใช้บริการ</a> · <a href="/refund">นโยบายคืนเงิน</a></span></footer>
+
+<aside className="adside">
+<a href="/advertise" style={{background:"linear-gradient(160deg,#fde68a,#f5c542 55%,#d97706)",color:"#111",borderRadius:22,padding:"26px 16px",textAlign:"center",textDecoration:"none",boxShadow:"0 20px 44px rgba(217,119,6,.35)"}}><div style={{fontSize:40}}>📢</div><b style={{fontSize:18}}>พื้นที่โฆษณา</b><p style={{margin:"8px 0 14px"}}>ว่าง! ลงโฆษณาของคุณตรงนี้</p><span style={{background:"#111",color:"#f5c542",padding:"9px 16px",borderRadius:999,fontWeight:800,display:"inline-block"}}>ติดต่อลงโฆษณา</span></a>
+<a href="/advertise" style={{background:"rgba(255,255,255,.04)",border:"1.5px dashed rgba(245,197,66,.6)",color:"#fff",borderRadius:22,padding:"26px 16px",textAlign:"center",textDecoration:"none",backdropFilter:"blur(10px)"}}><div style={{fontSize:34}}>🛍️</div><b>ร้านค้าของคุณ</b><p style={{color:"#93a2bb"}}>เห็นทุกครั้งที่คนเข้าเว็บ</p><span style={{color:"#f5c542",fontWeight:700}}>จองพื้นที่นี้ →</span></a>
+</aside>
+</main>}
