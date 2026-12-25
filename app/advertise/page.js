@@ -1,0 +1,8 @@
+export default function Page(){return <main style={{maxWidth:820,margin:"auto",padding:40,lineHeight:1.8}}><a href="/" style={{color:"#f5c542"}}>← หน้าแรก</a><div style={{fontSize:60}}>📢</div><h1>ติดต่อลงโฆษณา</h1><p style={{color:"#cbd5e1"}}>WEALTH AI STUDIO เปิดพื้นที่โฆษณาสำหรับร้านค้าและบริการที่อยากเข้าถึงกลุ่มคนขายของออนไลน์และครอบครัวที่ใช้เว็บของเราทุกวัน</p>
+<section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(230px,1fr))",gap:16,margin:"28px 0"}}>
+<div style={{background:"#111827",border:"1px solid #26304d",borderRadius:16,padding:24}}><h3>📌 พื้นที่ด้านข้าง</h3><p style={{color:"#94a3b8"}}>เห็นตลอดเวลาบนหน้าจอคอมพิวเตอร์ เหมาะกับร้านค้าและโปรโมชั่น</p></div>
+<div style={{background:"#111827",border:"1px solid #26304d",borderRadius:16,padding:24}}><h3>🖼️ แบนเนอร์หน้าแรก</h3><p style={{color:"#94a3b8"}}>เห็นทั้งมือถือและคอมพิวเตอร์ อยู่ก่อนท้ายหน้าแรก</p></div>
+<div style={{background:"#111827",border:"1px solid #26304d",borderRadius:16,padding:24}}><h3>🎮 โซนเกมเด็ก</h3><p style={{color:"#94a3b8"}}>เข้าถึงกลุ่มครอบครัวและผู้ปกครองที่เข้ามาเล่นเกมกับลูก</p></div></section>
+<h2>สนใจลงโฆษณา</h2><p style={{color:"#cbd5e1"}}>ส่งชื่อร้าน สินค้าหรือบริการ และระยะเวลาที่อยากลงมาได้เลย ราคาคุยกันได้ตามขนาดพื้นที่และระยะเวลาครับ</p>
+<a href="mailto:pondymt21@gmail.com?subject=สนใจลงโฆษณา WEALTH AI STUDIO" style={{background:"#f5c542",color:"#111",padding:"15px 30px",borderRadius:12,fontWeight:800,textDecoration:"none",display:"inline-block"}}>✉️ ส่งอีเมลติดต่อลงโฆษณา</a>
+<p style={{color:"#94a3b8"}}>อีเมล: pondymt21@gmail.com</p></main>}
