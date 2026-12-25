@@ -1,0 +1,1 @@
+export default function Home(){return <main style={{padding:40,maxWidth:900,margin:"auto"}}><h1>WEALTH AI STUDIO</h1><p>MVP 1.0 - AI ช่วยเขียนแคปชั่น คิดไอเดียธุรกิจ และคำนวณกำไร</p><a href="/tools" style={{color:"#f5c542"}}>เริ่มใช้เครื่องมือ →</a></main>}

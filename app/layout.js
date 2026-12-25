@@ -1,0 +1,1 @@
+export default function RootLayout({children}){return <html lang="th"><body style={{fontFamily:"sans-serif",margin:0,background:"#0b1020",color:"#fff"}}>{children}</body></html>}
