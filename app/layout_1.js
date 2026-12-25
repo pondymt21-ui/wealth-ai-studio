@@ -1,0 +1,1 @@
+export const metadata={title:"WEALTH AI STUDIO"};export default function RootLayout({children}){return <html lang="th"><body style={{fontFamily:"system-ui,sans-serif",margin:0,background:"#070b18",color:"#fff"}}>{children}</body></html>}
