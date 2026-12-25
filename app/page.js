@@ -1,5 +1,6 @@
 import TvPlayer from "./TvPlayer";
 import AdSlot from "./AdSlot";
+import AuthMenu from "./AuthMenu";
 
 export default function Home(){
 const nav=[["🎮 เกมเด็ก","/games"],["🎬 ดูหนัง","/movies"],["🎵 ฟังเพลง","/music"],["📰 ข่าว","/news"],["📚 บทความ","/blog"],["🛍️ สินค้าแนะนำ","/shop"],["🛎️ บริการ","/services"]];
@@ -60,7 +61,7 @@ footer a{color:#93a2bb;text-decoration:none}
 
 <nav className="nav">
 <div className="navtop"><a className="logo" href="/">◆ WEALTH <span>AI STUDIO</span></a>
-<div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="login" href="/login">เข้าสู่ระบบ</a><a className="signup" href="/login">✨ สมัครสมาชิกฟรี</a></div></div>
+<AuthMenu/></div>
 <div className="menu">{nav.map(n=><a key={n[1]} href={n[1]}>{n[0]}</a>)}</div>
 </nav><TvPlayer/><AdSlot label="แบนเนอร์ใต้จอทีวี" size="970 × 250"/>
 
