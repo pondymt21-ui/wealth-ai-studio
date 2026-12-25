@@ -1,7 +1,7 @@
 "use client";import {useEffect,useState} from "react";import {createClient} from "@supabase/supabase-js";
 export default function Dashboard(){const [user,setUser]=useState(null);
 useEffect(()=>{async function load(){const sb=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);const {data}=await sb.auth.getUser();if(!data.user){location.href="/login";return}setUser(data.user)}load()},[]);
-const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","/tools/caption"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","/tools/idea"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["🎮","โซนเกมเด็ก 5 เกม","เกมงู จับคู่ภาพ ทายตัวเลข และอื่นๆ","/games"]];
+const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","https://gemini.google.com/app?hl=th"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","https://gemini.google.com/app?hl=th"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["🎮","โซนเกมเด็ก 5 เกม","เกมงู จับคู่ภาพ ทายตัวเลข และอื่นๆ","/games"]];
 return <main style={{maxWidth:1000,margin:"auto",padding:40}}><a href="/" style={{color:"#f5c542"}}>← หน้าแรก</a><h1>Dashboard ของฉัน</h1><p style={{color:"#94a3b8"}}>{user?user.email:"กำลังโหลด..."}</p>
 <section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:16}}>
 <div style={{background:"#111827",padding:24,borderRadius:16}}><p>สถานะการใช้งาน</p><h2 style={{color:"#4ade80",fontSize:36}}>🎉 ใช้ฟรีทุกคน</h2><p>ไม่มีเครดิต ไม่มีค่าบริการ ใช้ได้ทุกเครื่องมือและทุกเกม</p></div>
