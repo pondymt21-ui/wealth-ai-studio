@@ -1,3 +1,4 @@
+import AdForm from "../AdForm";
 export default function Page(){
 const slots=[["📺","แบนเนอร์ใต้จอทีวี","ตำแหน่งทอง คนเปิดเว็บมาเจอทีวีแล้วเห็นโฆษณาต่อทันที","970 × 250"],["📌","พื้นที่ด้านข้างจอ","ติดตามสายตาตลอดเวลาบนคอมพิวเตอร์ เห็นทุกช่วงที่เลื่อนเว็บ","300 × 250"],["🖼️","แบนเนอร์กลางหน้าแรก","อยู่ระหว่างช่องค้นหากับเครื่องมือทำเงิน คนหยุดอ่านตรงนี้บ่อย","728 × 90"],["🔀","แบนเนอร์ระหว่างหมวด","คั่นระหว่างเครื่องมือกับโซนพักผ่อน เห็นทั้งมือถือและคอม","728 × 90"],["🎮","โซนเกมเด็ก","เข้าถึงกลุ่มครอบครัวและผู้ปกครองที่เข้ามาเล่นเกมกับลูก","728 × 90"],["🏁","แบนเนอร์ก่อนท้ายหน้า","จุดสุดท้ายก่อนคนออกจากเว็บ เหมาะกับโปรโมชั่นปิดการขาย","970 × 250"]];
 return <main style={{maxWidth:1040,margin:"auto",padding:"36px 22px 60px",fontFamily:"'Kanit',system-ui,sans-serif"}}>
@@ -13,7 +14,7 @@ return <main style={{maxWidth:1040,margin:"auto",padding:"36px 22px 60px",fontFa
 <p style={{color:"#93a2bb",fontWeight:300,lineHeight:1.75}}>{s[2]}</p>
 <p style={{color:"#f5c542",fontWeight:700}}>ขนาดภาพแนะนำ {s[3]} · <span style={{color:"#4ade80"}}>ว่าง</span></p></div>)}
 </section>
-<section style={{background:"linear-gradient(120deg,#fde68a,#f5c542 55%,#d97706)",color:"#111",borderRadius:28,padding:40,textAlign:"center",marginTop:44}}>
+<AdForm/><section style={{background:"linear-gradient(120deg,#fde68a,#f5c542 55%,#d97706)",color:"#111",borderRadius:28,padding:40,textAlign:"center",marginTop:44}}>
 <b style={{fontSize:27}}>สนใจจองพื้นที่?</b>
 <p style={{margin:"10px 0 22px"}}>ส่งชื่อร้าน สินค้าหรือบริการ ตำแหน่งที่อยากลง และระยะเวลามาได้เลย ราคาคุยกันได้ตามขนาดพื้นที่และระยะเวลาครับ</p>
 <a href="mailto:pondymt21@gmail.com?subject=สนใจลงโฆษณา WEALTH AI STUDIO" style={{background:"#111",color:"#f5c542",padding:"15px 34px",borderRadius:999,fontWeight:800,textDecoration:"none",display:"inline-block"}}>✉️ ส่งอีเมลจองพื้นที่</a>

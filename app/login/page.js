@@ -2,7 +2,7 @@
 import {useState} from "react";
 import {createClient} from "@supabase/supabase-js";
 export default function Login(){
-const [email,setEmail]=useState("");
+const [email,setEmail]=useState("");const [name,setName]=useState("");
 const [password,setPassword]=useState("");
 const [msg,setMsg]=useState("");
 const [show,setShow]=useState(false);
@@ -11,13 +11,14 @@ function client(){return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,proce
 async function signUp(){
  if(!process.env.NEXT_PUBLIC_SUPABASE_URL){setMsg("ยังไม่ได้เชื่อม Supabase: ใส่ Environment Variables ใน Vercel ก่อนครับ");return}
  if(!email||!password){setMsg("กรอกอีเมลและรหัสผ่านก่อนครับ");return}
- setBusy(true);const {error}=await client().auth.signUp({email,password});setBusy(false);
+ setBusy(true);const {error}=await client().auth.signUp({email,password,options:{data:{display_name:name}}});setBusy(false);
  setMsg(error?error.message:"✨ สมัครสำเร็จ! ลองกดเข้าสู่ระบบได้เลยครับ")}
 async function signIn(){
  if(!process.env.NEXT_PUBLIC_SUPABASE_URL){setMsg("ยังไม่ได้เชื่อม Supabase ครับ");return}
  if(!email||!password){setMsg("กรอกอีเมลและรหัสผ่านก่อนครับ");return}
  setBusy(true);const {error}=await client().auth.signInWithPassword({email,password});setBusy(false);
  if(error)setMsg(error.message);else location.href="/dashboard"}
+async function reset(){if(!email){setMsg("กรอกอีเมลก่อน แล้วกดลืมรหัสผ่านครับ");return}const {error}=await client().auth.resetPasswordForEmail(email,{redirectTo:location.origin+"/login"});setMsg(error?error.message:"ส่งลิงก์ตั้งรหัสผ่านใหม่ไปอีเมลแล้วครับ")}
 return <main className="wrap">
 <style>{`
 @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800&display=swap');
@@ -53,13 +54,13 @@ input:focus{border-color:#f5c542;box-shadow:0 0 0 4px rgba(245,197,66,.15)}
 <div className="logo">◆ WEALTH AI STUDIO</div>
 <h1>ยินดีต้อนรับ<br/><span className="gold">สมาชิก WEALTH AI</span></h1>
 <p className="sub">เข้าสู่ระบบเพื่อใช้เครื่องมือและเกมทั้งหมด ฟรี</p>
-<label>อีเมล</label>
+<label>ชื่อของคุณ (ตอนสมัครสมาชิก)</label><div className="field"><span>👤</span><input value={name} onChange={e=>setName(e.target.value)} placeholder="ชื่อเล่นหรือชื่อร้าน" autoComplete="name"/></div><label>อีเมล</label>
 <div className="field"><span>✉️</span><input type="email" value={email} onChange={e=>setEmail(e.target.value)} placeholder="you@email.com" autoComplete="email"/></div>
 <label>รหัสผ่าน</label>
 <div className="field"><span>🔒</span><input type={show?"text":"password"} value={password} onChange={e=>setPassword(e.target.value)} onKeyDown={e=>{if(e.key==="Enter")signIn()}} placeholder="รหัสผ่านของคุณ" autoComplete="current-password"/><button className="eye" type="button" onClick={()=>setShow(!show)} aria-label="แสดงรหัสผ่าน">{show?"🙈":"👁️"}</button></div>
 <button className="btn primary" onClick={signIn} disabled={busy}>{busy?"กำลังดำเนินการ...":"เข้าสู่ระบบ →"}</button>
 <button className="btn ghost" onClick={signUp} disabled={busy}>✨ สมัครสมาชิกใหม่ ฟรี</button>
-<p className="msg">{msg}</p>
+<button className="btn" style={{background:"none",border:0,color:"#93a2bb",marginTop:8}} onClick={reset}>ลืมรหัสผ่าน?</button><p className="msg">{msg}</p>
 <div className="trust">🔒 ข้อมูลปลอดภัยด้วยระบบ Supabase · 🎉 ไม่มีค่าบริการ</div>
 </section>
 </main>}
