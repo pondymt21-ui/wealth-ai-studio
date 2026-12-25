@@ -1,6 +1,7 @@
 import TvPlayer from "./TvPlayer";
 import AdSlot from "./AdSlot";
 import AuthMenu from "./AuthMenu";
+import SiteTools from "./SiteTools";
 
 export default function Home(){
 const nav=[["🎮 เกมเด็ก","/games"],["🎬 ดูหนัง","/movies"],["🎵 ฟังเพลง","/music"],["📰 ข่าว","/news"],["📚 บทความ","/blog"],["🛍️ สินค้าแนะนำ","/shop"],["🛎️ บริการ","/services"]];
@@ -59,7 +60,7 @@ footer a{color:#93a2bb;text-decoration:none}
 @media(max-width:640px){.search{flex-direction:column}.search button{padding:15px}.panel{padding:24px 18px}.hero{padding:60px 4px 50px}}
 `}</style>
 
-<nav className="nav">
+<SiteTools/><nav className="nav">
 <div className="navtop"><a className="logo" href="/">◆ WEALTH <span>AI STUDIO</span></a>
 <AuthMenu/></div>
 <div className="menu">{nav.map(n=><a key={n[1]} href={n[1]}>{n[0]}</a>)}</div>

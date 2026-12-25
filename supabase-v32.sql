@@ -1,0 +1,24 @@
+-- WEALTH AI STUDIO V32 : Supabase > SQL Editor > New query > วางทั้งหมด > Run
+create table if not exists public.ad_slots(label text primary key,title text,description text,link text,button_text text,is_active boolean default false,updated_at timestamptz default now());
+create table if not exists public.site_settings(key text primary key,value text);
+create table if not exists public.page_views(id bigint generated always as identity primary key,path text,created_at timestamptz default now());
+alter table public.ad_slots enable row level security;
+alter table public.site_settings enable row level security;
+alter table public.page_views enable row level security;
+drop policy if exists "public read slots" on public.ad_slots;
+create policy "public read slots" on public.ad_slots for select using(true);
+drop policy if exists "owner manage slots" on public.ad_slots;
+create policy "owner manage slots" on public.ad_slots for all using((auth.jwt()->>'email')='pondymt21@gmail.com') with check((auth.jwt()->>'email')='pondymt21@gmail.com');
+drop policy if exists "public read settings" on public.site_settings;
+create policy "public read settings" on public.site_settings for select using(true);
+drop policy if exists "owner manage settings" on public.site_settings;
+create policy "owner manage settings" on public.site_settings for all using((auth.jwt()->>'email')='pondymt21@gmail.com') with check((auth.jwt()->>'email')='pondymt21@gmail.com');
+drop policy if exists "anyone count view" on public.page_views;
+create policy "anyone count view" on public.page_views for insert with check(true);
+drop policy if exists "owner read views" on public.page_views;
+create policy "owner read views" on public.page_views for select using((auth.jwt()->>'email')='pondymt21@gmail.com');
+grant select on public.ad_slots, public.site_settings to anon, authenticated;
+grant insert, update, delete on public.ad_slots, public.site_settings to authenticated;
+grant insert on public.page_views to anon, authenticated;
+grant select on public.page_views to authenticated;
+grant usage, select on sequence public.page_views_id_seq to anon, authenticated;
