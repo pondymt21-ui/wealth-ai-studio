@@ -1,0 +1,8 @@
+"use client";import {useEffect,useState} from "react";const btn={background:"#f5c542",border:0,padding:"13px 28px",borderRadius:12,fontWeight:800,fontSize:16,cursor:"pointer"};
+export default function Page(){const icons=["🐶","🐱","🐰","🦊","🐼","🦁"];const [cards,setCards]=useState([]);const [open,setOpen]=useState([]);const [done,setDone]=useState([]);const [moves,setMoves]=useState(0);
+function start(){setCards([...icons,...icons].sort(()=>Math.random()-.5));setOpen([]);setDone([]);setMoves(0)}
+useEffect(start,[]);
+function click(i){if(open.includes(i)||done.includes(i)||open.length===2)return;const o=[...open,i];setOpen(o);if(o.length===2){setMoves(m=>m+1);if(cards[o[0]]===cards[o[1]]){setDone(d=>[...d,...o]);setOpen([])}else setTimeout(()=>setOpen([]),800)}}
+return <main style={{maxWidth:560,margin:"auto",padding:32,textAlign:"center"}}><a href="/games" style={{color:"#f5c542"}}>← โซนเกม</a><h1>🃏 เกมจับคู่ภาพ</h1><p>เปิดไปแล้ว {moves} ครั้ง · จับคู่ได้ {done.length/2}/6 คู่</p>
+<div style={{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:10}}>{cards.map((c,i)=><button key={i} onClick={()=>click(i)} style={{height:92,fontSize:44,borderRadius:14,border:"2px solid #26304d",background:done.includes(i)?"#14532d":open.includes(i)?"#1e293b":"#f5c542",cursor:"pointer"}}>{open.includes(i)||done.includes(i)?c:"❓"}</button>)}</div>
+{done.length===12&&<h2>🎉 เก่งมาก! จับคู่ครบแล้ว</h2>}<br/><button style={btn} onClick={start}>🔄 เล่นใหม่</button></main>}

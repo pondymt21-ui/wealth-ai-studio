@@ -1,0 +1,7 @@
+"use client";import {useState} from "react";const btn={background:"#f5c542",border:0,padding:"13px 28px",borderRadius:12,fontWeight:800,fontSize:16,cursor:"pointer"};
+export default function Page(){const [ans,setAns]=useState(()=>Math.floor(Math.random()*100)+1);const [val,setVal]=useState("");const [msg,setMsg]=useState("ฉันคิดเลขไว้ 1 ถึง 100 ทายดูสิ!");const [tries,setTries]=useState(0);
+function guess(){const n=Number(val);if(!n)return;setTries(t=>t+1);if(n===ans)setMsg("🎉 ถูกต้อง! เลข "+ans+" ทายไป "+(tries+1)+" ครั้ง เก่งมาก!");else setMsg(n<ans?"⬆️ น้อยไป ลองเลขใหญ่กว่านี้":"⬇️ มากไป ลองเลขเล็กกว่านี้");setVal("")}
+function restart(){setAns(Math.floor(Math.random()*100)+1);setTries(0);setMsg("เริ่มใหม่! ทายเลข 1 ถึง 100")}
+return <main style={{maxWidth:520,margin:"auto",padding:32,textAlign:"center"}}><a href="/games" style={{color:"#f5c542"}}>← โซนเกม</a><h1>🔢 เกมทายตัวเลข</h1><div style={{fontSize:80}}>🤔</div><h2>{msg}</h2>
+<input type="number" value={val} onChange={e=>setVal(e.target.value)} onKeyDown={e=>e.key==="Enter"&&guess()} placeholder="ใส่ตัวเลข" style={{padding:14,fontSize:20,width:180,borderRadius:12,textAlign:"center"}}/><br/><br/>
+<button style={btn} onClick={guess}>ทายเลย!</button> <button style={btn} onClick={restart}>🔄 เริ่มใหม่</button></main>}

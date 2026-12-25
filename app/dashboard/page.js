@@ -1,11 +1,10 @@
 "use client";import {useEffect,useState} from "react";import {createClient} from "@supabase/supabase-js";
-export default function Dashboard(){const [user,setUser]=useState(null);const [credits,setCredits]=useState(10);const [plan,setPlan]=useState("Free");
-useEffect(()=>{async function load(){const sb=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);const {data}=await sb.auth.getUser();if(!data.user){location.href="/login";return}setUser(data.user);const {data:p}=await sb.from("profiles").select("*").eq("id",data.user.id).single();if(p){setCredits(p.credits);setPlan(p.plan)}}load()},[]);
-const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","/tools/caption"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","/tools/idea"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["💎","เติมเครดิต / อัปเกรด","ดูแพ็กเกจ Pro และ Business","/pricing"],["🐍","เกมงูกินแอปเปิ้ล","เกมสนุกๆ สำหรับเด็ก เล่นฟรี","/games/snake"]];
+export default function Dashboard(){const [user,setUser]=useState(null);
+useEffect(()=>{async function load(){const sb=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);const {data}=await sb.auth.getUser();if(!data.user){location.href="/login";return}setUser(data.user)}load()},[]);
+const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","/tools/caption"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","/tools/idea"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["🎮","โซนเกมเด็ก 5 เกม","เกมงู จับคู่ภาพ ทายตัวเลข และอื่นๆ","/games"]];
 return <main style={{maxWidth:1000,margin:"auto",padding:40}}><a href="/" style={{color:"#f5c542"}}>← หน้าแรก</a><h1>Dashboard ของฉัน</h1><p style={{color:"#94a3b8"}}>{user?user.email:"กำลังโหลด..."}</p>
-<section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:16}}>
-<div style={{background:"#111827",padding:24,borderRadius:16}}><p>เครดิตคงเหลือ</p><h2 style={{color:"#f5c542",fontSize:42}}>{credits}</h2><p>ใช้ AI 1 ครั้ง = 1 เครดิต</p></div>
-<div style={{background:"#111827",padding:24,borderRadius:16}}><p>แพ็กเกจปัจจุบัน</p><h2 style={{fontSize:42}}>{plan}</h2><a href="/pricing" style={{color:"#f5c542"}}>อัปเกรดเป็น Pro →</a></div>
-<div style={{background:"#111827",padding:24,borderRadius:16}}><p style={{marginTop:0}}>เครื่องมือทั้งหมด</p>
+<section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:16}}>
+<div style={{background:"#111827",padding:24,borderRadius:16}}><p>สถานะการใช้งาน</p><h2 style={{color:"#4ade80",fontSize:36}}>🎉 ใช้ฟรีทุกคน</h2><p>ไม่มีเครดิต ไม่มีค่าบริการ ใช้ได้ทุกเครื่องมือและทุกเกม</p></div>
+<div style={{background:"#111827",padding:24,borderRadius:16}}><p style={{marginTop:0}}>เครื่องมือและเกมทั้งหมด</p>
 {tools.map(t=><a key={t[3]} href={t[3]} style={{display:"flex",gap:12,alignItems:"center",background:"#0f172a",border:"1px solid #26304d",borderRadius:12,padding:"12px 14px",marginBottom:10,color:"#fff",textDecoration:"none"}}><span style={{fontSize:22}}>{t[0]}</span><span><b style={{display:"block"}}>{t[1]}</b><small style={{color:"#94a3b8"}}>{t[2]}</small></span><span style={{marginLeft:"auto",color:"#f5c542"}}>→</span></a>)}
 </div></section></main>}
