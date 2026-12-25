@@ -1,4 +1,5 @@
 import TvPlayer from "./TvPlayer";
+import AdSlot from "./AdSlot";
 
 export default function Home(){
 const nav=[["🎮 เกมเด็ก","/games"],["🎬 ดูหนัง","/movies"],["🎵 ฟังเพลง","/music"],["📰 ข่าว","/news"],["📚 บทความ","/blog"],["🛍️ สินค้าแนะนำ","/shop"],["🛎️ บริการ","/services"]];
@@ -61,7 +62,7 @@ footer a{color:#93a2bb;text-decoration:none}
 <div className="navtop"><a className="logo" href="/">◆ WEALTH <span>AI STUDIO</span></a>
 <div style={{display:"flex",gap:10,alignItems:"center",flexWrap:"wrap"}}><a className="login" href="/login">เข้าสู่ระบบ</a><a className="signup" href="/login">✨ สมัครสมาชิกฟรี</a></div></div>
 <div className="menu">{nav.map(n=><a key={n[1]} href={n[1]}>{n[0]}</a>)}</div>
-</nav><TvPlayer/>
+</nav><TvPlayer/><AdSlot label="แบนเนอร์ใต้จอทีวี" size="970 × 250"/>
 
 <section className="hero">
 <span className="badge">✦ เครื่องมือ AI สำหรับคนขายของและอยากมีรายได้เสริม</span>
@@ -78,11 +79,11 @@ footer a{color:#93a2bb;text-decoration:none}
 <div className="short">{links.map(l=><a key={l[1]} href={l[2]} target="_blank" rel="noreferrer"><div style={{fontSize:36,marginBottom:8}}>{l[0]}</div><b>{l[1]}</b></a>)}</div>
 </section>
 
-<h2 className="title">เครื่องมือทำเงิน <span className="gold">ระดับโปร</span></h2>
+<AdSlot label="แบนเนอร์กลางหน้าแรก" size="728 × 90"/><h2 className="title">เครื่องมือทำเงิน <span className="gold">ระดับโปร</span></h2>
 <p className="sub">เลือกเครื่องมือที่ต้องการ แล้วเริ่มได้ทันที ไม่ต้องติดตั้งอะไรเลย</p>
 <section className="grid">{tools.map(t=><a className="card" key={t[1]} href={t[3]}><div className="icon">{t[0]}</div><h3>{t[1]}</h3><p>{t[2]}</p><span className="go">เปิดใช้งาน →</span></a>)}</section>
 
-<h2 className="title">พักผ่อนและติดตามโลก <span className="gold">ในที่เดียว</span></h2>
+<AdSlot label="แบนเนอร์ระหว่างหมวด" size="728 × 90"/><h2 className="title">พักผ่อนและติดตามโลก <span className="gold">ในที่เดียว</span></h2>
 <p className="sub">เกมสำหรับเด็ก หนัง เพลง และข่าว จากแหล่งถูกลิขสิทธิ์ทั้งหมด</p>
 <section className="grid">{life.map(t=><a className="card" key={t[1]} href={t[3]} style={{textAlign:"center"}}><div className="icon">{t[0]}</div><h3>{t[1]}</h3><p>{t[2]}</p><span className="go">เข้าไปเลย →</span></a>)}</section>
 
@@ -102,7 +103,7 @@ footer a{color:#93a2bb;text-decoration:none}
 <input name="body" type="email" required placeholder="อีเมลของคุณ"/><button type="submit">ส่งให้ฉัน</button></form>
 </section>
 
-<h2 className="title">คำถามที่พบบ่อย</h2><p className="sub">ทุกอย่างที่อยากรู้ก่อนเริ่มใช้</p>
+<AdSlot label="แบนเนอร์ก่อนท้ายหน้า" size="970 × 250"/><h2 className="title">คำถามที่พบบ่อย</h2><p className="sub">ทุกอย่างที่อยากรู้ก่อนเริ่มใช้</p>
 <section style={{maxWidth:820,margin:"0 auto 60px"}}>{faqs.map(f=><div className="faq" key={f[0]}><b>{f[0]}</b><p>{f[1]}</p></div>)}</section>
 
 <footer><span>© 2026 WEALTH AI STUDIO</span>
