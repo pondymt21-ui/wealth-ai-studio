@@ -1,7 +1,7 @@
 "use client";import {useEffect,useState} from "react";import {createClient} from "@supabase/supabase-js";
 export default function Dashboard(){const [user,setUser]=useState(null);const [credits,setCredits]=useState(10);const [plan,setPlan]=useState("Free");
 useEffect(()=>{async function load(){const sb=createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);const {data}=await sb.auth.getUser();if(!data.user){location.href="/login";return}setUser(data.user);const {data:p}=await sb.from("profiles").select("*").eq("id",data.user.id).single();if(p){setCredits(p.credits);setPlan(p.plan)}}load()},[]);
-const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","/tools/caption"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","/tools/idea"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["💎","เติมเครดิต / อัปเกรด","ดูแพ็กเกจ Pro และ Business","/pricing"]];
+const tools=[["✍️","AI Caption Pro","เขียนแคปชั่นขายของ 3 แบบ","/tools/caption"],["💡","AI Business Idea","คิดไอเดียธุรกิจจากทุนของคุณ","/tools/idea"],["🧮","Profit Calculator","คำนวณกำไรก่อนตั้งราคา","/tools/calculator"],["💎","เติมเครดิต / อัปเกรด","ดูแพ็กเกจ Pro และ Business","/pricing"],["🐍","เกมงูกินแอปเปิ้ล","เกมสนุกๆ สำหรับเด็ก เล่นฟรี","/games/snake"]];
 return <main style={{maxWidth:1000,margin:"auto",padding:40}}><a href="/" style={{color:"#f5c542"}}>← หน้าแรก</a><h1>Dashboard ของฉัน</h1><p style={{color:"#94a3b8"}}>{user?user.email:"กำลังโหลด..."}</p>
 <section style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(220px,1fr))",gap:16}}>
 <div style={{background:"#111827",padding:24,borderRadius:16}}><p>เครดิตคงเหลือ</p><h2 style={{color:"#f5c542",fontSize:42}}>{credits}</h2><p>ใช้ AI 1 ครั้ง = 1 เครดิต</p></div>
